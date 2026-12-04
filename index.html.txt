@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Móveis planejados sob medida pela Büüron.">
+  <title>Büüron | Móveis Planejados</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#inicio" aria-label="Büüron, início">
+      <img src="logo.jpg" alt="Büüron — Móveis Planejados">
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="eyebrow">Móveis Planejados</div>
+        <h1>Um projeto bom <em>começa ouvindo.</em></h1>
+        <p>Soluções sob medida para aproveitar melhor cada canto, sem deixar de lado o jeito de quem mora ali.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projetos">Conheça nossos projetos</a>
+          <a class="text-link" href="#contato">Vamos conversar ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro reveal" id="sobre">
+      <div>
+        <div class="section-label">Um pouco sobre nós</div>
+        <h2>Cada casa tem seu ritmo. <em>O projeto acompanha.</em></h2>
+      </div>
+      <div class="intro-copy">
+        <p>Cada ambiente tem suas particularidades: uma rotina, uma personalidade e um jeito próprio de ocupar o espaço.</p>
+        <p>Na Büüron, acreditamos que um bom projeto começa ouvindo quem vai viver nele. Buscamos unir estética, funcionalidade e atenção aos detalhes em cada criação.</p>
+        <p>O resultado são ambientes pensados para fazer parte da vida real — e não apenas para serem bonitos em fotografias.</p>
+        <div class="signature">Büüron</div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="projetos">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-label">Nosso portfólio</div>
+          <h2>Feito para cada <em>espaço.</em></h2>
+        </div>
+        <p>Algumas possibilidades de como os detalhes certos podem transformar um ambiente.</p>
+      </div>
+
+      <div class="project-grid">
+        <button class="project reveal" data-gallery="cozinhas">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Ambiente de cozinha">
+          </div>
+          <div class="project-info"><h3>Cozinhas</h3><span>01 / Ambientes</span></div>
+        </button>
+
+        <button class="project reveal" data-gallery="salas">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1200&q=85" alt="Ambiente de sala">
+          </div>
+          <div class="project-info"><h3>Salas</h3><span>02 / Ambientes</span></div>
+        </button>
+
+        <button class="project reveal" data-gallery="quartos">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85" alt="Ambiente de quarto">
+          </div>
+          <div class="project-info"><h3>Quartos</h3><span>03 / Ambientes</span></div>
+        </button>
+
+        <button class="project reveal" data-gallery="banheiros">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=85" alt="Ambiente de banheiro">
+          </div>
+          <div class="project-info"><h3>Banheiros</h3><span>04 / Ambientes</span></div>
+        </button>
+      </div>
+
+      <p class="portfolio-note">
+        As fotografias são referências visuais. Troque-as por imagens dos projetos da Büüron antes de apresentar esses ambientes como trabalhos realizados pela empresa.
+      </p>
+    </section>
+
+    <section class="details">
+      <div class="details-header reveal">
+        <div class="section-label">Nossa maneira de trabalhar</div>
+        <h2>O projeto aparece nos detalhes <em>do dia a dia.</em></h2>
+        <p>Um projeto bem pensado acolhe, funciona e combina com você.</p>
+      </div>
+
+      <div class="details-grid">
+        <article class="detail-item reveal">
+          <div class="detail-number">01</div>
+          <h3>Projeto pensado</h3>
+          <p>Cada espaço é analisado para aproveitar melhor suas possibilidades e necessidades.</p>
+        </article>
+        <article class="detail-item reveal">
+          <div class="detail-number">02</div>
+          <h3>Escolhas cuidadosas</h3>
+          <p>Materiais, cores e acabamentos escolhidos para criar ambientes equilibrados e funcionais.</p>
+        </article>
+        <article class="detail-item reveal">
+          <div class="detail-number">03</div>
+          <h3>Atenção aos detalhes</h3>
+          <p>São os pequenos detalhes que ajudam a transformar um ambiente em um espaço especial.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact reveal" id="contato">
+      <div class="section-label">Vamos conversar sobre seu espaço?</div>
+      <h2>Tem uma ideia para tirar do papel?</h2>
+      <p>Conte um pouco sobre sua ideia. Será um prazer conversar e descobrir o que podemos criar para você.</p>
+      <a class="button" href="https://wa.me/556699885264" target="_blank" rel="noopener noreferrer">Fale com a Büüron ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#inicio" aria-label="Büüron, início">
+      <img src="logo.jpg" alt="Büüron — Móveis Planejados">
+    </a>
+    <p>© 2026 Büüron Móveis Planejados.<br>Móveis sob medida, com atenção ao espaço e à rotina.</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/556699885264" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 .8A15.1 15.1 0 0 0 3 23.6L1 31l7.6-2A15.1 15.1 0 1 0 16 .8zm0 27.4c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.3 12.3 0 1 1 16 28.2zm6.8-9.2c-.4-.2-2.2-1.1-2.6-1.2-.4-.2-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.3-.5.3-.9.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3 0-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.3 2.6 4 6.3 5.6.9.4 1.6.6 2.2.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5z"/>
+    </svg>
+  </a>
+
+  <div class="gallery" id="gallery" aria-hidden="true">
+    <button class="gallery-close" aria-label="Fechar galeria">×</button>
+    <button class="gallery-arrow gallery-prev" aria-label="Imagem anterior">‹</button>
+    <button class="gallery-arrow gallery-next" aria-label="Próxima imagem">›</button>
+    <div class="gallery-content">
+      <div class="gallery-top">
+        <span id="gallery-title"></span>
+        <span id="gallery-count"></span>
+      </div>
+      <div class="gallery-image-wrap">
+        <img id="gallery-image" src="" alt="Imagem do projeto">
+      </div>
+      <div class="gallery-bottom">BÜÜRON — MÓVEIS PLANEJADOS</div>
+    </div>
+  </div>
+</body>
+</html>
